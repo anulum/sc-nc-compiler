@@ -20,6 +20,7 @@ SC-NC-COMPILER — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-nc-compiler)](https://api.reuse.software/info/github.com/anulum/sc-nc-compiler)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17630/badge)](https://www.bestpractices.dev/projects/17630)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24988979.svg)](https://doi.org/10.5281/zenodo.24988979)
 
 SC-NC Compiler is being built as the compiler split out of SC-NeuroCore: the intermediate representation of a spiking network, its lowering to register-transfer-level hardware bundles, the photonic hand-off, compression, energy models and export. It imports SC-NC Core, SC-NC Catalogue and SC-NC Engine, and it hands its bundles to the circuit platform. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed network compiler, RTL lowering runner, photonic hand-off writer or qualified record schema.
 
@@ -81,7 +82,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
 ## Licence
