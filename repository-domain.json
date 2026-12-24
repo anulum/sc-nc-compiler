@@ -14,10 +14,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SC-NC-COMPILER",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "1c05c70dbad1dcde8183f8e307d546bf4cd06369f5034b56318706b9f490d063",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "23da4100c7f2e6f362bba2fd2224279e6dddbecd0f7de093e3169d18bb522b69",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
