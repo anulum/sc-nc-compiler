@@ -17,6 +17,7 @@ SC-NeuroCore holds every layer of the stack in one package, so a change to one l
 ## Decision
 
 **What SC-NC Compiler owns:**
+
 - ir graph;
 - rtl lowering bundle;
 - photonic hand-off.
@@ -38,6 +39,7 @@ SC-NeuroCore holds every layer of the stack in one package, so a change to one l
 **What it cannot qualify:** unmoved code, unimplemented schemas or results.
 
 **Architectural consequences:**
+
 - code moves here only through SC-NeuroCore's split import gate, unit by unit, with its tests and language counterparts;
 - SC-NC Compiler never imports a repository later in the split order;
 - SC-NeuroCore keeps a facade for each moved package until its users have moved.
