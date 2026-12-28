@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SC-NC-COMPILER"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-compiler"
-LOCK_SHA256 = "69232b96971c819fed2d18cb21605ff59c194215454621468400e5f9f56100f1"
+LOCK_SHA256 = "e8830d1305f807106db091d47dbcee2f39c00e8089fceb60f7df1ff3526a6b15"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
