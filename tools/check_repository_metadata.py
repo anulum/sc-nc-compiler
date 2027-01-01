@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # SC-NC-COMPILER — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SC-NC-COMPILER"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-compiler"
-LOCK_SHA256 = "fe28a237f302b870063646a3ca46f5c12382f5e49165dfb6547308ae08c8f7c1"
+LOCK_SHA256 = "eb326efed643495f4d64cd6e7a7f37d10858ec62e1171c3c37a87d91cc3b1106"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
